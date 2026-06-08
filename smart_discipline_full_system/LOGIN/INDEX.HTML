@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Login Integration</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Load Google Identity Services SDK -->
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Selamat Datang</h2>
+        <p>Silakan login untuk melanjutkan</p>
+        
+        <!-- Wadah untuk Tombol Google -->
+        <div id="buttonDiv"></div>
+
+        <!-- Area Informasi Profil (Akan muncul setelah login) -->
+        <div id="profile" class="hidden">
+            <img id="userImg" src="" alt="Foto Profil">
+            <h3 id="userName"></h3>
+            <p id="userEmail"></p>
+            <button onclick="logout()">Keluar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
